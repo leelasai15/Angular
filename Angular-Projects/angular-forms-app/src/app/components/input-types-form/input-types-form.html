@@ -1,0 +1,251 @@
+<div class="form-container">
+  <h1>Angular Form - Common Input Types</h1>
+
+  <form [formGroup]="form" (ngSubmit)="onSubmit()" class="form">
+    <!-- Text Input -->
+    <div class="form-group">
+      <label for="textInput">Text Input:</label>
+      <input
+        type="text"
+        id="textInput"
+        formControlName="textInput"
+        class="form-control"
+        placeholder="Enter text"
+      />
+      <span
+        class="error"
+        *ngIf="form.get('textInput')?.hasError('required') && form.get('textInput')?.touched"
+      >
+        Text is required
+      </span>
+    </div>
+
+    <!-- Email Input -->
+    <div class="form-group">
+      <label for="emailInput">Email Input:</label>
+      <input
+        type="email"
+        id="emailInput"
+        formControlName="emailInput"
+        class="form-control"
+        placeholder="Enter email"
+      />
+      <span
+        class="error"
+        *ngIf="form.get('emailInput')?.hasError('required') && form.get('emailInput')?.touched"
+      >
+        Email is required
+      </span>
+      <span
+        class="error"
+        *ngIf="form.get('emailInput')?.hasError('email') && form.get('emailInput')?.touched"
+      >
+        Invalid email format
+      </span>
+    </div>
+
+    <!-- Password Input -->
+    <div class="form-group">
+      <label for="passwordInput">Password Input:</label>
+      <input
+        type="password"
+        id="passwordInput"
+        formControlName="passwordInput"
+        class="form-control"
+        placeholder="Min 6 characters"
+      />
+      <span
+        class="error"
+        *ngIf="
+          form.get('passwordInput')?.hasError('required') && form.get('passwordInput')?.touched
+        "
+      >
+        Password is required
+      </span>
+      <span
+        class="error"
+        *ngIf="
+          form.get('passwordInput')?.hasError('minlength') && form.get('passwordInput')?.touched
+        "
+      >
+        Password must be at least 6 characters
+      </span>
+    </div>
+
+    <!-- Number Input -->
+    <div class="form-group">
+      <label for="numberInput">Number Input:</label>
+      <input
+        type="number"
+        id="numberInput"
+        formControlName="numberInput"
+        class="form-control"
+        placeholder="Enter a number"
+      />
+      <span
+        class="error"
+        *ngIf="form.get('numberInput')?.hasError('required') && form.get('numberInput')?.touched"
+      >
+        Number is required
+      </span>
+    </div>
+
+    <!-- Date Input -->
+    <div class="form-group">
+      <label for="dateInput">Date Input:</label>
+      <input type="date" id="dateInput" formControlName="dateInput" class="form-control" />
+      <span
+        class="error"
+        *ngIf="form.get('dateInput')?.hasError('required') && form.get('dateInput')?.touched"
+      >
+        Date is required
+      </span>
+    </div>
+
+    <!-- URL Input -->
+    <div class="form-group">
+      <label for="urlInput">URL Input:</label>
+      <input
+        type="url"
+        id="urlInput"
+        formControlName="urlInput"
+        class="form-control"
+        placeholder="https://example.com"
+      />
+      <span
+        class="error"
+        *ngIf="form.get('urlInput')?.hasError('required') && form.get('urlInput')?.touched"
+      >
+        URL is required
+      </span>
+      <span
+        class="error"
+        *ngIf="form.get('urlInput')?.hasError('pattern') && form.get('urlInput')?.touched"
+      >
+        Must be a valid URL (http:// or https://)
+      </span>
+    </div>
+
+    <!-- Telephone Input -->
+    <div class="form-group">
+      <label for="telephoneInput">Telephone Input:</label>
+      <input
+        type="tel"
+        id="telephoneInput"
+        formControlName="telephoneInput"
+        class="form-control"
+        placeholder="10+ digits"
+      />
+      <span
+        class="error"
+        *ngIf="
+          form.get('telephoneInput')?.hasError('pattern') && form.get('telephoneInput')?.touched
+        "
+      >
+        Must be at least 10 digits
+      </span>
+    </div>
+
+    <!-- Checkbox Input -->
+    <div class="form-group">
+      <input
+        type="checkbox"
+        id="checkboxInput"
+        formControlName="checkboxInput"
+        class="form-control-checkbox"
+      />
+      <label for="checkboxInput" class="label-inline">I agree to terms and conditions</label>
+    </div>
+
+    <!-- Radio Input -->
+    <div class="form-group">
+      <label>Radio Input (Select Option):</label>
+      <div class="radio-group">
+        <div>
+          <input
+            type="radio"
+            id="radio1"
+            value="option1"
+            formControlName="radioInput"
+            class="form-control-radio"
+          />
+          <label for="radio1" class="label-inline">Option 1</label>
+        </div>
+        <div>
+          <input
+            type="radio"
+            id="radio2"
+            value="option2"
+            formControlName="radioInput"
+            class="form-control-radio"
+          />
+          <label for="radio2" class="label-inline">Option 2</label>
+        </div>
+        <div>
+          <input
+            type="radio"
+            id="radio3"
+            value="option3"
+            formControlName="radioInput"
+            class="form-control-radio"
+          />
+          <label for="radio3" class="label-inline">Option 3</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Select Input -->
+    <div class="form-group">
+      <label for="selectInput">Select Input:</label>
+      <select id="selectInput" formControlName="selectInput" class="form-control">
+        <option value="">Choose an option</option>
+        <option value="option1">Option 1</option>
+        <option value="option2">Option 2</option>
+        <option value="option3">Option 3</option>
+        <option value="option4">Option 4</option>
+      </select>
+    </div>
+
+    <!-- Textarea Input -->
+    <div class="form-group">
+      <label for="textareaInput">Textarea Input:</label>
+      <textarea
+        id="textareaInput"
+        formControlName="textareaInput"
+        class="form-control"
+        rows="4"
+        placeholder="Enter multiple lines of text"
+      ></textarea>
+      <span
+        class="error"
+        *ngIf="
+          form.get('textareaInput')?.hasError('required') && form.get('textareaInput')?.touched
+        "
+      >
+        Textarea is required
+      </span>
+    </div>
+
+    <!-- File Input -->
+    <div class="form-group">
+      <label for="fileInput">File Input:</label>
+      <input type="file" id="fileInput" formControlName="fileInput" class="form-control" />
+    </div>
+
+    <!-- Form Actions -->
+    <div class="form-actions">
+      <button type="submit" class="btn btn-submit" [disabled]="form.invalid">Submit</button>
+      <button type="button" class="btn btn-reset" (click)="resetForm()">Reset</button>
+    </div>
+
+    <!-- Form Status -->
+    <div class="form-status">
+      <p>
+        Form Valid: <strong>{{ form.valid }}</strong>
+      </p>
+      <p>
+        Form Touched: <strong>{{ form.touched }}</strong>
+      </p>
+    </div>
+  </form>
+</div>

@@ -1,0 +1,144 @@
+.form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}
+
+.label-inline {
+  font-weight: normal;
+  display: inline;
+  margin-left: 5px;
+}
+
+.form-control,
+.form-control-range,
+.form-control-color {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.form-control:focus,
+.form-control-range:focus,
+.form-control-color:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 3px rgba(76, 175, 80, 0.3);
+}
+
+.form-control-range {
+  padding: 0;
+  cursor: pointer;
+}
+
+.form-control-checkbox,
+.form-control-radio {
+  cursor: pointer;
+  margin-right: 5px;
+  width: 16px;
+  height: 16px;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-left: 10px;
+}
+
+.radio-group div {
+  display: flex;
+  align-items: center;
+}
+
+.color-value {
+  font-size: 12px;
+  color: #666;
+  margin-top: 3px;
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-submit {
+  background-color: #4caf50;
+  color: white;
+}
+
+.btn-submit:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+.btn-submit:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.btn-reset {
+  background-color: #2196f3;
+  color: white;
+}
+
+.btn-reset:hover {
+  background-color: #0b7dda;
+}
+
+.form-status {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.form-status p {
+  margin: 5px 0;
+  color: #666;
+}

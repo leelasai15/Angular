@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "BusBookingSystem": {
+    "angular-forms-app": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -55,15 +55,12 @@
         },
         "serve": {
           "builder": "@angular/build:dev-server",
-          "options": {
-            "proxyConfig": "proxy.conf.json"
-          },
           "configurations": {
             "production": {
-              "buildTarget": "BusBookingSystem:build:production"
+              "buildTarget": "angular-forms-app:build:production"
             },
             "development": {
-              "buildTarget": "BusBookingSystem:build:development"
+              "buildTarget": "angular-forms-app:build:development"
             }
           },
           "defaultConfiguration": "development"

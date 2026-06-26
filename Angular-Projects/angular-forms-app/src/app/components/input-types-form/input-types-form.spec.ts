@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { BusList } from './bus-list';
+import { InputTypesForm } from './input-types-form';
 
-describe('BusList', () => {
-  let component: BusList;
-  let fixture: ComponentFixture<BusList>;
+describe('InputTypesForm', () => {
+  let component: InputTypesForm;
+  let fixture: ComponentFixture<InputTypesForm>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [BusList],
+      imports: [InputTypesForm],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(BusList);
+    fixture = TestBed.createComponent(InputTypesForm);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
