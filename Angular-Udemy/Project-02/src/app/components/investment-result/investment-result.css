@@ -1,0 +1,31 @@
+table {
+  max-width: 55rem;
+  margin: 3rem auto;
+  border-collapse: collapse;
+  text-align: right;
+  width: 100%;
+}
+
+thead {
+  color: #30c3a6;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+th {
+  padding: 1rem 0.75rem;
+}
+
+td {
+  padding: 1rem 0.75rem;
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+tbody tr:hover {
+  background-color: rgba(48, 195, 166, 0.08);
+}
+
+.center {
+  text-align: center;
+}

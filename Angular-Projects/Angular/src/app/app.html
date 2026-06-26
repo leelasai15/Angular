@@ -1,0 +1,30 @@
+<header class="app-header">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="app-logo">
+      <i class="bi bi-bus-front-fill me-2"></i>Bus Booking System
+    </div>
+    <nav class="d-none d-md-flex gap-4">
+      <span class="nav-link-item">Home</span>
+      <span class="nav-link-item">My Bookings</span>
+    </nav>
+  </div>
+</header>
+
+<div class="container pb-5">
+  <app-search />
+  <app-bus-list />
+
+  <section id="booking-form" class="booking-section mb-5">
+    <h2 class="section-title">Select Your Seats</h2>
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <app-seat-selection />
+      </div>
+      <div class="col-lg-7">
+        <app-booking-form />
+      </div>
+    </div>
+  </section>
+
+  <app-booking-confirmation />
+</div>
